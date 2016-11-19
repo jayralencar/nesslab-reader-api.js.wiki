@@ -15,6 +15,15 @@ Stop reading tags
 ## reader.close();
 Shutdown the socket connection.
 
+## reader.reboot();
+Reboot reader
+
+## reader.disableAntenna(antennaport[, callback]);
+Disable antenna reading by port;
+
+## reader.enableAntenna(antennaport[, callback]);
+Enable antenna reading by port;
+
 
 
 
